@@ -209,7 +209,7 @@ async function route(req,res){
   const term=watch.manufacturerTerm(u.searchParams.get('q'));
   if(!key())return send(res,503,{error:'식품안전나라 실시간 API가 설정되지 않았습니다.'});
   const cached=await cachedSearch(term,'BSSH_NM');
-  return send(res,200,{...watch.latest(cached.rows,term),query:u.searchParams.get('q'),checkedAt:new Date(cached.checkedAt).toISOString(),stale:cached.stale});
+  return send(res,200,{...watch.latest(cached.rows,term,u.searchParams.get('manufacturer')||'',Number(u.searchParams.get('page')||1)),query:u.searchParams.get('q'),checkedAt:new Date(cached.checkedAt).toISOString(),stale:cached.stale});
  }
  if(u.pathname==='/api/search'){
   const o=search.options(u.searchParams),mode=u.searchParams.get('mode')||'live';

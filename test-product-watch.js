@@ -23,3 +23,13 @@ test('four watch cards auto-load and changing one never reloads the other three;
  for(const r of requests.slice(1,4))r.resolve({ok:false,json:async()=>({error:'공식 API 조회 오류'})});await new Promise(setImmediate);
  assert.equal(timers.size,0);assert.equal(heads[1].children[3].textContent,'조회 실패');
 });
+
+test('manufacturer selection uses exact names across full results and pages independently',()=>{
+ const rows=Array.from({length:27},(_,i)=>({PRDLST_REPORT_NO:String(i),BSSH_NM:i<24?'대상 주식회사':'대상식품',PRMS_DT:'202611'+String(i+1).padStart(2,'0')}));
+ const all=latest(rows,'대상');assert.equal(all.total,27);assert.equal(all.manufacturers.length,2);assert.equal(all.pages,3);
+ const first=latest(rows,'대상','대상 주식회사',1),second=latest(rows,'대상','대상 주식회사',2),third=latest(rows,'대상','대상 주식회사',3);
+ assert.equal(first.total,24);assert.equal(second.page,2);assert.equal(third.rows.length,4);
+ assert.equal(new Set([...first.rows,...second.rows,...third.rows].map(p=>p.PRDLST_REPORT_NO)).size,24);
+ assert.ok([...first.rows,...second.rows,...third.rows].every(p=>p.BSSH_NM==='대상 주식회사'));
+ assert.throws(()=>latest(rows,'대상','없는 회사'));assert.throws(()=>latest(rows,'대상','',-1));
+});
