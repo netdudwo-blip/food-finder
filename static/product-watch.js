@@ -2,11 +2,8 @@
 (()=>{
  const host=document.getElementById('product-watch-grid');if(!host)return;
  const defaults=['행복모아','현대무브','주식회사삼립','씨제이푸드빌주식회사'];
- const storageKey='food-finder-product-watch-v1';
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
- let saved;try{saved=JSON.parse(localStorage.getItem(storageKey))}catch{}
- const names=Array.isArray(saved)&&saved.length===4&&saved.every(x=>typeof x==='string'&&x.trim().length>=2&&x.length<=80)?saved:defaults.slice();
- function persist(){try{localStorage.setItem(storageKey,JSON.stringify(names))}catch{}}
+ const names=defaults.slice();
  function date(value){const t=String(value||'').replace(/\D/g,'');return t.length===8?t.slice(0,4)+'.'+t.slice(4,6)+'.'+t.slice(6):'보고일자 미제공'}
  const cards=[];
  for(let index=0;index<4;index++){
@@ -24,7 +21,7 @@
    query=query.trim();if(query.length<2||query.length>80){status.textContent='제조사명을 2~80자로 입력하세요.';return}
    pager.replaceChildren();
    const id=++state.id;state.controller?.abort();clearInterval(state.timer);state.controller=new AbortController();
-   state.query=query;names[index]=query;persist();title.textContent=manufacturer||query;
+   state.query=query;names[index]=query;title.textContent=manufacturer||query;
    if(!manufacturer){filter.replaceChildren();const all=node('option','전체 제조사');all.value='';filter.append(all);filter.value=''}filter.disabled=true;list.replaceChildren();foot.textContent='';
    card.setAttribute('aria-busy','true');submit.disabled=true;submit.textContent='조회 중';
    const started=Date.now();status.textContent='데이터를 가져오는 중 · 0초';
