@@ -204,6 +204,13 @@ async function route(req,res){
   const facts=p.filing?.sales.source===sales?.source?p.filing:await require('./lib/company-report').cachedFacts(sales);
   return send(res,200,{sales,status,certificates,facts});
  }
+ if(u.pathname==='/api/product-watch'){
+  const watch=require('./lib/product-watch');
+  const term=watch.manufacturerTerm(u.searchParams.get('q'));
+  if(!key())return send(res,503,{error:'식품안전나라 실시간 API가 설정되지 않았습니다.'});
+  const cached=await cachedSearch(term,'BSSH_NM');
+  return send(res,200,{...watch.latest(cached.rows,term),query:u.searchParams.get('q'),checkedAt:new Date(cached.checkedAt).toISOString(),stale:cached.stale});
+ }
  if(u.pathname==='/api/search'){
   const o=search.options(u.searchParams),mode=u.searchParams.get('mode')||'live';
   if(!['demo','live'].includes(mode))return send(res,400,{error:'검색 모드가 올바르지 않습니다.'});
@@ -249,7 +256,7 @@ async function route(req,res){
   }catch{ingredients_status='api_error'}
   return send(res,200,{product,ingredients,mode,ingredients_status});
  }
- const assets={'/favicon.ico':'static/favicon.ico','/static/favicon.svg':'static/favicon.svg','/static/favicon-32.png':'static/favicon-32.png','/static/apple-touch-icon.png':'static/apple-touch-icon.png','/static/pack-photo-8.jpg':'static/pack-photo-8.jpg','/static/pack-photo-7.jpg':'static/pack-photo-7.jpg','/static/pack-photo-6.jpg':'static/pack-photo-6.jpg','/static/pack-photo-5.jpg':'static/pack-photo-5.jpg','/static/pack-photo-4.jpg':'static/pack-photo-4.jpg','/static/pack-photo-3.jpg':'static/pack-photo-3.jpg','/static/pack-photo-2.jpg':'static/pack-photo-2.jpg','/static/pack-photo-1.jpg':'static/pack-photo-1.jpg','/static/pack-photo-0.jpg':'static/pack-photo-0.jpg','/static/packaging.js':'static/packaging.js','/static/packaging-data.json':'static/packaging-data.json','/static/packaging-materials.json':'static/packaging-materials.json','/static/market.js':'static/market.js','/static/hero.js':'static/hero.js','/static/market-data.json':'static/market-data.json','/static/food-produce.jpg':'static/food-produce.jpg','/static/food-table.jpg':'static/food-table.jpg','/static/company.js':'static/company.js','/static/result-page.js':'static/result-page.js','/static/sections.js':'static/sections.js','/':'index.html','/static/app.js':'static/app.js','/static/search-ui.js':'static/search-ui.js','/static/style.css':'static/style.css','/static/buying.js':'static/buying.js','/static/buying-view.js':'static/buying-view.js'};
+ const assets={'/favicon.ico':'static/favicon.ico','/static/favicon.svg':'static/favicon.svg','/static/favicon-32.png':'static/favicon-32.png','/static/apple-touch-icon.png':'static/apple-touch-icon.png','/static/pack-photo-8.jpg':'static/pack-photo-8.jpg','/static/pack-photo-7.jpg':'static/pack-photo-7.jpg','/static/pack-photo-6.jpg':'static/pack-photo-6.jpg','/static/pack-photo-5.jpg':'static/pack-photo-5.jpg','/static/pack-photo-4.jpg':'static/pack-photo-4.jpg','/static/pack-photo-3.jpg':'static/pack-photo-3.jpg','/static/pack-photo-2.jpg':'static/pack-photo-2.jpg','/static/pack-photo-1.jpg':'static/pack-photo-1.jpg','/static/pack-photo-0.jpg':'static/pack-photo-0.jpg','/static/packaging.js':'static/packaging.js','/static/packaging-data.json':'static/packaging-data.json','/static/packaging-materials.json':'static/packaging-materials.json','/static/market.js':'static/market.js','/static/hero.js':'static/hero.js','/static/market-data.json':'static/market-data.json','/static/food-produce.jpg':'static/food-produce.jpg','/static/food-table.jpg':'static/food-table.jpg','/static/company.js':'static/company.js','/static/result-page.js':'static/result-page.js','/static/sections.js':'static/sections.js','/':'index.html','/static/product-watch.js':'static/product-watch.js','/static/app.js':'static/app.js','/static/search-ui.js':'static/search-ui.js','/static/style.css':'static/style.css','/static/buying.js':'static/buying.js','/static/buying-view.js':'static/buying-view.js'};
  if(!assets[u.pathname])return send(res,404,{error:'페이지를 찾을 수 없습니다.'});
  const file=path.join(root,assets[u.pathname]);
  let body=fs.readFileSync(file);
