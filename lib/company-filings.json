@@ -168,5 +168,85 @@
       "address": "서울특별시 송파구 중대로 132 (가락동, 후니드빌딩)",
       "business": "위탁급식, 인력공급, 건물관리용역, 조경공사업, 방송장비 및 제작시설임대업"
     }
+  },
+  "1101110508311": {
+    "sales": {
+      "amount": "1978001066837",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001397",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1313110033129": {
+    "sales": {
+      "amount": "330731966827",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410001659",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1311110000221": {
+    "sales": {
+      "amount": "292138578788",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330000128",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1601110123408": {
+    "sales": {
+      "amount": "262925255319",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410000434",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1615110012595": {
+    "sales": {
+      "amount": "103821861362",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407001813",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1101110090516": {
+    "sales": {
+      "amount": "1606120134768",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "별도·개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001066",
+      "label": "금감원 DART 사업보고서"
+    }
+  },
+  "1101116332590": {
+    "sales": {
+      "amount": "444838419779",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "별도·개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000900",
+      "label": "금감원 DART 사업보고서"
+    }
+  },
+  "1615110044225": {
+    "sales": {
+      "amount": "597709502110",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "별도·개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001023",
+      "label": "금감원 DART 사업보고서"
+    }
   }
 }
