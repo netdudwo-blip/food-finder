@@ -69,7 +69,7 @@
    p=await api('/api/company',{id});
   }catch(e){if(token===selection)sheet.replaceChildren(emptyState('기업 정보를 열지 못했어요.',e.message,'!'));return;}
   if(token!==selection)return;
-  const title=heading('03 / COMPANY PROFILE',p.name);
+  const title=heading('04 / COMPANY PROFILE',p.name);
   if(p.stock)title.append(el('span','종목코드 '+p.stock,'smalllabel'));
   const highlights=el('div',null,'company-metrics');
   const sales=metric('최근 확인 연간 매출액','공시 확인 중…');
@@ -164,6 +164,7 @@
   finally{if(token===sequence){submit.disabled=false;submit.textContent='검색하기 ↗';}}
  }
  function start(value){query=value.trim();if(query){input.value=query;search(1);}}
+ document.addEventListener?.('foodfinder:company-trend',event=>{if(/^\d{13}$/.test(event.detail?.id))openCompany(event.detail.id);else if(event.detail?.query)start(event.detail.query)});
  form.onsubmit=e=>{e.preventDefault();start(input.value);};
  document.querySelectorAll('[data-company-example]').forEach(button=>{
   button.onclick=()=>start(button.dataset.companyExample);

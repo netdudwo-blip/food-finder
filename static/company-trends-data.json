@@ -1,0 +1,350 @@
+{
+  "checkedAt": "2026-12-01",
+  "year": 2025,
+  "tabs": [
+    {
+      "id": "all",
+      "label": "전체회사",
+      "scope": "CEO스코어 2025년 매출 기준 국내 500대 기업 조사 상위 10개사",
+      "basis": "연결 기준 원칙 · 지주사·지배기업은 개별 기준(조사 원문). 금융업 영업수익 포함. 다른 탭의 별도매출과 직접 비교하지 마세요.",
+      "rows": [
+        {
+          "id": "1301110006246",
+          "name": "삼성전자",
+          "query": "삼성전자",
+          "amount": "333605900000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101110085450",
+          "name": "현대자동차",
+          "query": "현대자동차",
+          "amount": "186254500000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101110037998",
+          "name": "기아",
+          "query": "기아",
+          "amount": "114140900000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1146710001456",
+          "name": "한국전력공사",
+          "query": "한국전력공사",
+          "amount": "97429300000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1344110001387",
+          "name": "SK하이닉스",
+          "query": "에스케이하이닉스",
+          "amount": "97146700000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101112487050",
+          "name": "LG전자",
+          "query": "LG전자",
+          "amount": "89200900000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101110002959",
+          "name": "한화",
+          "query": "한화",
+          "amount": "74785400000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101110215536",
+          "name": "현대모비스",
+          "query": "현대모비스",
+          "amount": "61118100000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101118042379",
+          "name": "SK온",
+          "query": "에스케이온",
+          "amount": "56747600000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        },
+        {
+          "id": "1101350000937",
+          "name": "한국산업은행",
+          "query": "한국산업은행",
+          "amount": "52644100000000",
+          "industry": "전체 업종",
+          "basis": "조사 원문 기준",
+          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
+          "sourceLabel": "CEO스코어 500대 기업 조사"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "label": "식품계열",
+      "scope": "주요 식품·음료 제조기업의 확인된 2025년 법인 매출 상위 10개사",
+      "basis": "별도·개별 및 법인 결산 기준. 기업 전체 실적이며 식품 부문만의 매출이 아닙니다. 서울우유는 조합 영업수익입니다. 모든 국내 기업을 전수 조사한 순위가 아닙니다.",
+      "rows": [
+        {
+          "id": "1101113748253",
+          "name": "CJ제일제당",
+          "query": "CJ제일제당",
+          "amount": "7281140720000",
+          "industry": "식품·바이오",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001116",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101110327125",
+          "name": "대상",
+          "query": "대상",
+          "amount": "3528856015820",
+          "industry": "소재·가공식품",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327000936",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101116536481",
+          "name": "롯데웰푸드",
+          "query": "롯데웰푸드",
+          "amount": "3282856614951",
+          "industry": "제과·빙과",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000907",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1341110002258",
+          "name": "오뚜기",
+          "query": "오뚜기",
+          "amount": "2988655024536",
+          "industry": "가공식품",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000621",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101110057574",
+          "name": "농심",
+          "query": "농심",
+          "amount": "2734714249425",
+          "industry": "면·스낵",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003892",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1615110022122",
+          "name": "동원홈푸드",
+          "query": "동원홈푸드",
+          "amount": "2643330000000",
+          "industry": "소스·식자재",
+          "basis": "법인 결산",
+          "source": "https://egroup.go.kr/egps/wi/stat/kap/psitnCmpnySumryList.do",
+          "sourceLabel": "공정위 기업집단포털",
+          "note": ""
+        },
+        {
+          "id": "1101110003684",
+          "name": "롯데칠성음료",
+          "query": "롯데칠성음료",
+          "amount": "2566970000000",
+          "industry": "음료·주류",
+          "basis": "법인 결산",
+          "source": "https://egroup.go.kr/egps/wi/stat/kap/psitnCmpnySumryList.do",
+          "sourceLabel": "공정위 기업집단포털",
+          "note": ""
+        },
+        {
+          "id": "1101110028591",
+          "name": "하이트진로",
+          "query": "하이트진로",
+          "amount": "2240431695323",
+          "industry": "주류",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000752",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101112101816",
+          "name": "동원F&B",
+          "query": "동원F&B",
+          "amount": "2179222239481",
+          "industry": "가공식품",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000629",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": null,
+          "name": "서울우유협동조합",
+          "query": "서울우유협동조합",
+          "amount": "2100766151147",
+          "industry": "유제품·협동조합",
+          "basis": "조합 영업수익",
+          "source": "https://www.seoulmilk.co.kr/attach.sm?gubun=operate_notice&rf=20260403110358_3.pdf",
+          "sourceLabel": "서울우유 2025년 손익계산서",
+          "note": "신용사업 영업수익 포함. 기업 기본정보 미수록"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "label": "제과·제빵",
+      "scope": "제과·제빵 사업을 하는 주요 제조기업의 확인된 2025년 별도 매출 상위 10개사",
+      "basis": "별도·개별 기준 · 과자·초콜릿·빵 제조기업 및 복합 식품기업 포함. 각 기업 전체 매출이며 제과·제빵 부문 매출이나 시장점유율 순위가 아닙니다. 공개 공시를 확인한 주요기업 간 비교입니다.",
+      "rows": [
+        {
+          "id": "1101116536481",
+          "name": "롯데웰푸드",
+          "query": "롯데웰푸드",
+          "amount": "3282856614951",
+          "industry": "과자·초콜릿·빙과",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000907",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101110508311",
+          "name": "상미당홀딩스 (구 파리크라상)",
+          "query": "상미당홀딩스 (구 파리크라상)",
+          "amount": "1978001066837",
+          "industry": "빵·베이커리",
+          "basis": "개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001397",
+          "sourceLabel": "금감원 DART 감사보고서",
+          "note": "2025년 파리크라상 법인의 실적. 2026년 사명 변경·분할 전 기준"
+        },
+        {
+          "id": "1101110090516",
+          "name": "삼립",
+          "query": "삼립",
+          "amount": "1606120134768",
+          "industry": "빵·식품",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001066",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101116417805",
+          "name": "오리온",
+          "query": "오리온",
+          "amount": "1145838309534",
+          "industry": "과자·초콜릿",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001320",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1615110044225",
+          "name": "해태제과식품",
+          "query": "해태제과식품",
+          "amount": "597709502110",
+          "industry": "과자·초콜릿",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001023",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1101116332590",
+          "name": "크라운제과",
+          "query": "크라운제과",
+          "amount": "444838419779",
+          "industry": "과자",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000900",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": ""
+        },
+        {
+          "id": "1313110033129",
+          "name": "에스피엘",
+          "query": "에스피엘",
+          "amount": "330731966827",
+          "industry": "빵 제조",
+          "basis": "개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410001659",
+          "sourceLabel": "금감원 DART 감사보고서",
+          "note": ""
+        },
+        {
+          "id": "1311110000221",
+          "name": "샤니",
+          "query": "샤니",
+          "amount": "292138578788",
+          "industry": "빵 제조",
+          "basis": "개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330000128",
+          "sourceLabel": "금감원 DART 감사보고서",
+          "note": ""
+        },
+        {
+          "id": "1601110123408",
+          "name": "로쏘 (성심당)",
+          "query": "로쏘 (성심당)",
+          "amount": "262925255319",
+          "industry": "베이커리",
+          "basis": "개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410000434",
+          "sourceLabel": "금감원 DART 감사보고서",
+          "note": ""
+        },
+        {
+          "id": "1615110012595",
+          "name": "삼광식품",
+          "query": "삼광식품",
+          "amount": "103821861362",
+          "industry": "과자·초콜릿",
+          "basis": "개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407001813",
+          "sourceLabel": "금감원 DART 감사보고서",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
