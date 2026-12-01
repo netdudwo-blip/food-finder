@@ -143,8 +143,8 @@
   },
   "1101113748253": {
     "sales": {
-      "amount": "7281140720",
-      "unit": "천원",
+      "amount": "7281140720000",
+      "unit": "원",
       "period": "2025-12-31",
       "basis": "별도·개별",
       "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001116",
@@ -246,6 +246,26 @@
       "period": "2025-12-31",
       "basis": "별도·개별",
       "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001023",
+      "label": "금감원 DART 사업보고서"
+    }
+  },
+  "1615110022122": {
+    "sales": {
+      "amount": "2643329507310",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "별도·개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000404",
+      "label": "금감원 DART 감사보고서"
+    }
+  },
+  "1101110003684": {
+    "sales": {
+      "amount": "2566969761664",
+      "unit": "원",
+      "period": "2025-12-31",
+      "basis": "별도·개별",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004566",
       "label": "금감원 DART 사업보고서"
     }
   }

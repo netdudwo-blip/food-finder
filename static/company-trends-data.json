@@ -5,116 +5,136 @@
     {
       "id": "all",
       "label": "전체회사",
-      "scope": "CEO스코어 2025년 매출 기준 국내 500대 기업 조사 상위 10개사",
-      "basis": "연결 기준 원칙 · 지주사·지배기업은 개별 기준(조사 원문). 금융업 영업수익 포함. 다른 탭의 별도매출과 직접 비교하지 마세요.",
+      "scope": "국내 주요 비금융 상장 공시기업의 확인된 2025년 연결 매출 상위 10개사 · 지주회사 포함",
+      "basis": "금감원 DART 연결재무제표 기준. 금융업 제외 · 공개 공시를 확인한 주요기업 간 비교이며 국내 모든 기업의 전수 순위가 아닙니다. 지주회사와 자회사 매출은 중복될 수 있습니다. 다른 탭의 별도 매출과 직접 비교하지 마세요.",
       "rows": [
         {
           "id": "1301110006246",
           "name": "삼성전자",
-          "query": "삼성전자",
-          "amount": "333605900000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "삼성전자(주)",
+          "amount": "333605938000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002820",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "통신 및 방송 장비 제조업",
+          "stock": "005930",
+          "period": "2025-12-31"
         },
         {
           "id": "1101110085450",
           "name": "현대자동차",
-          "query": "현대자동차",
-          "amount": "186254500000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "현대자동차(주)",
+          "amount": "186254472000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001394",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "내연기관 승용차 및 기타 여객용 자동차 제조업",
+          "stock": "005380",
+          "period": "2025-12-31"
+        },
+        {
+          "id": "1101110769583",
+          "name": "SK",
+          "query": "SK(주)",
+          "amount": "122703338000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001157",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "지주회사",
+          "stock": "034730",
+          "period": "2025-12-31"
         },
         {
           "id": "1101110037998",
           "name": "기아",
-          "query": "기아",
-          "amount": "114140900000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "기아(주)",
+          "amount": "114140919000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001224",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "내연기관 승용차 및 기타 여객용 자동차 제조업",
+          "stock": "000270",
+          "period": "2025-12-31"
         },
         {
           "id": "1146710001456",
           "name": "한국전력공사",
-          "query": "한국전력공사",
-          "amount": "97429300000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "한국전력공사(주)",
+          "amount": "97429346000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000686",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "송전 및 배전업",
+          "stock": "015760",
+          "period": "2025-12-31"
         },
         {
           "id": "1344110001387",
           "name": "SK하이닉스",
-          "query": "에스케이하이닉스",
-          "amount": "97146700000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "에스케이하이닉스(주)",
+          "amount": "97146675000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "다이오드, 트랜지스터 및 유사 반도체소자 제조업",
+          "stock": "000660",
+          "period": "2025-12-31"
         },
         {
           "id": "1101112487050",
           "name": "LG전자",
-          "query": "LG전자",
-          "amount": "89200900000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "LG전자(주)",
+          "amount": "89200882000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260706000276",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "통신 및 방송 장비 제조업",
+          "stock": "066570",
+          "period": "2025-12-31"
+        },
+        {
+          "id": "1101113710385",
+          "name": "SK이노베이션",
+          "query": "SK이노베이션(주)",
+          "amount": "80296054243000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000827",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "석유 정제품 제조업",
+          "stock": "096770",
+          "period": "2025-12-31"
         },
         {
           "id": "1101110002959",
           "name": "한화",
-          "query": "한화",
-          "amount": "74785400000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "query": "(주)한화",
+          "amount": "74785440000000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003871",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "화약 및 불꽃제품 제조업",
+          "stock": "000880",
+          "period": "2025-12-31"
         },
         {
-          "id": "1101110215536",
-          "name": "현대모비스",
-          "query": "현대모비스",
-          "amount": "61118100000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
-        },
-        {
-          "id": "1101118042379",
-          "name": "SK온",
-          "query": "에스케이온",
-          "amount": "56747600000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
-        },
-        {
-          "id": "1101350000937",
-          "name": "한국산업은행",
-          "query": "한국산업은행",
-          "amount": "52644100000000",
-          "industry": "전체 업종",
-          "basis": "조사 원문 기준",
-          "source": "https://m.ceoscoredaily.com/page/view/2026050414123578803",
-          "sourceLabel": "CEO스코어 500대 기업 조사"
+          "id": "1701110638661",
+          "name": "HD현대",
+          "query": "에이치디현대(주)",
+          "amount": "71259438270000",
+          "basis": "연결",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000872",
+          "sourceLabel": "금감원 DART 연결재무제표",
+          "industry": "지주회사",
+          "stock": "267250",
+          "period": "2025-12-31"
         }
       ]
     },
     {
       "id": "food",
       "label": "식품계열",
-      "scope": "주요 식품·음료 제조기업의 확인된 2025년 법인 매출 상위 10개사",
-      "basis": "별도·개별 및 법인 결산 기준. 기업 전체 실적이며 식품 부문만의 매출이 아닙니다. 서울우유는 조합 영업수익입니다. 모든 국내 기업을 전수 조사한 순위가 아닙니다.",
+      "scope": "DART 공시를 확인한 주요 식품·음료 제조기업의 2025년 별도 매출 상위 10개사",
+      "basis": "금감원 DART 별도·개별 재무제표 기준. 기업 전체 매출이며 식품 부문만의 매출이 아닙니다. 모든 국내 기업을 전수 조사한 순위가 아닙니다.",
       "rows": [
         {
           "id": "1101113748253",
@@ -175,23 +195,26 @@
           "id": "1615110022122",
           "name": "동원홈푸드",
           "query": "동원홈푸드",
-          "amount": "2643330000000",
+          "amount": "2643329507310",
           "industry": "소스·식자재",
-          "basis": "법인 결산",
-          "source": "https://egroup.go.kr/egps/wi/stat/kap/psitnCmpnySumryList.do",
-          "sourceLabel": "공정위 기업집단포털",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000404",
+          "sourceLabel": "금감원 DART 감사보고서",
           "note": ""
         },
         {
           "id": "1101110003684",
           "name": "롯데칠성음료",
           "query": "롯데칠성음료",
-          "amount": "2566970000000",
+          "amount": "2566969761664",
           "industry": "음료·주류",
-          "basis": "법인 결산",
-          "source": "https://egroup.go.kr/egps/wi/stat/kap/psitnCmpnySumryList.do",
-          "sourceLabel": "공정위 기업집단포털",
-          "note": ""
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311004566",
+          "sourceLabel": "금감원 DART 사업보고서",
+          "note": "",
+          "unit": "원",
+          "period": "2025-12-31",
+          "label": "금감원 DART 사업보고서"
         },
         {
           "id": "1101110028591",
@@ -216,15 +239,14 @@
           "note": ""
         },
         {
-          "id": null,
-          "name": "서울우유협동조합",
-          "query": "서울우유협동조합",
-          "amount": "2100766151147",
-          "industry": "유제품·협동조합",
-          "basis": "조합 영업수익",
-          "source": "https://www.seoulmilk.co.kr/attach.sm?gubun=operate_notice&rf=20260403110358_3.pdf",
-          "sourceLabel": "서울우유 2025년 손익계산서",
-          "note": "신용사업 영업수익 포함. 기업 기본정보 미수록"
+          "id": "1101110034308",
+          "name": "삼양식품",
+          "query": "삼양식품",
+          "amount": "1901833914086",
+          "industry": "면·가공식품",
+          "basis": "별도·개별",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001082",
+          "sourceLabel": "금감원 DART 사업보고서"
         }
       ]
     },
@@ -251,7 +273,7 @@
           "query": "상미당홀딩스 (구 파리크라상)",
           "amount": "1978001066837",
           "industry": "빵·베이커리",
-          "basis": "개별",
+          "basis": "별도·개별",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001397",
           "sourceLabel": "금감원 DART 감사보고서",
           "note": "2025년 파리크라상 법인의 실적. 2026년 사명 변경·분할 전 기준"
@@ -306,7 +328,7 @@
           "query": "에스피엘",
           "amount": "330731966827",
           "industry": "빵 제조",
-          "basis": "개별",
+          "basis": "별도·개별",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410001659",
           "sourceLabel": "금감원 DART 감사보고서",
           "note": ""
@@ -317,7 +339,7 @@
           "query": "샤니",
           "amount": "292138578788",
           "industry": "빵 제조",
-          "basis": "개별",
+          "basis": "별도·개별",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330000128",
           "sourceLabel": "금감원 DART 감사보고서",
           "note": ""
@@ -328,7 +350,7 @@
           "query": "로쏘 (성심당)",
           "amount": "262925255319",
           "industry": "베이커리",
-          "basis": "개별",
+          "basis": "별도·개별",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260410000434",
           "sourceLabel": "금감원 DART 감사보고서",
           "note": ""
@@ -339,7 +361,7 @@
           "query": "삼광식품",
           "amount": "103821861362",
           "industry": "과자·초콜릿",
-          "basis": "개별",
+          "basis": "별도·개별",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407001813",
           "sourceLabel": "금감원 DART 감사보고서",
           "note": ""

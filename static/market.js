@@ -6,7 +6,7 @@
  function plot(canvas,card,mode){
   const ctx=canvas.getContext('2d'),width=canvas.clientWidth||500,height=205,dpr=window.devicePixelRatio||1;
   canvas.width=width*dpr;canvas.height=height*dpr;ctx.scale(dpr,dpr);
-  const sets=card.series.map(s=>({name:s.name,points:s[mode],color:s.color}));
+  const sets=card.series.map(s=>({name:s.name,points:(s[mode]||[]),color:s.color}));
   const dates=[...new Set(sets.flatMap(s=>s.points.map(p=>p[0])))].sort().slice(-12);
   const values=sets.flatMap(s=>s.points.filter(p=>dates.includes(p[0])).map(p=>p[1]));
   if(!values.length)return;
@@ -77,11 +77,13 @@
 
  }
  function cardView(card){
-  const article=el('article');article.className='market-card';
+  const article=el('article');article.className='market-card';article.dataset.card=card.id;
   const head=el('div');head.className='market-card-head';
   const title=el('h2',card.title),select=el('select');
   select.setAttribute('aria-label',card.title+' 표시 기간');
-  select.append(new Option('연간 · 최근 12년','annual'),new Option('월간 · 최근 12개월','monthly'));
+  const periodNames={annual:'연간 · 최근 12년',monthly:'월간 · 최근 12개월',quarterly:'분기 · 최근 12분기'};
+  for(const mode of card.modes||['annual','monthly'])select.append(new Option(periodNames[mode],mode));
+  if(card.defaultMode)select.value=card.defaultMode;
   const product=el('select');
   product.setAttribute('aria-label',card.title+' 종목');
   product.append(new Option(card.series.length?'전체 종목':'자료 연결 준비 중','all'));
@@ -106,7 +108,7 @@
   const source=el('a',card.source+' ↗');source.href=card.url;source.target='_blank';source.rel='noopener noreferrer';
   const note=el('p',card.note);note.className='market-note';
   article.append(summary,legend,card.series.length?chart:empty,meta,source,detail,note);
-  if(card.id==='materials')detail.hidden=true;
+  if(card.checkedAt)note.textContent+=' 자료 확인 '+card.checkedAt+'.';
   if(card.id==='cpi'){
    const extra=el('a','연간 통계 원본 ↗');extra.href='https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KR';extra.target='_blank';extra.rel='noopener noreferrer';article.append(extra);
   }
@@ -129,7 +131,7 @@
      const value=new Map(s[mode]).get(date);row.append(el('td',value==null?'미제공':value.toLocaleString('ko-KR',{maximumFractionDigits:2})));
     });table.append(row);
    });
-   canvas.setAttribute('aria-label',card.title+' '+selected.map(s=>s.name).join(' · ')+' '+(mode==='annual'?'연간':'월간')+' 그래프. 마우스 또는 좌우 방향키로 상세값 확인. 아래 기간별 수치에서도 확인할 수 있습니다.');
+   canvas.setAttribute('aria-label',card.title+' '+selected.map(s=>s.name).join(' · ')+' '+(mode==='annual'?'연간':mode==='quarterly'?'분기':'월간')+' 그래프. 마우스 또는 좌우 방향키로 상세값 확인. 아래 기간별 수치에서도 확인할 수 있습니다.');
    if(selected.length)plot(canvas,{...card,series:selected},mode);
   }
   select.onchange=render;product.onchange=render;
@@ -138,6 +140,7 @@
  }
  fetch('/static/market-data.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
   host.replaceChildren();data.cards.forEach(cardView);
+  fetch('/api/market/materials').then(r=>{if(!r.ok)throw Error();return r.json()}).then(card=>{const old=[...host.children].find(n=>n.dataset.card==='materials');if(old)old.remove();cardView(card)}).catch(()=>{});
   document.getElementById('market-date').textContent='자료 확인 '+data.checkedAt+' · 각 차트의 마지막 공표 기간을 확인하세요.';
  }).catch(()=>{host.textContent='자료를 불러오지 못했습니다. 페이지를 새로고침해 주세요.'});
 })();

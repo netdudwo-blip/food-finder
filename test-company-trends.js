@@ -4,7 +4,8 @@ const data=require('./static/company-trends-data.json');
 test('trend data has three scoped annual top tens with descending exact revenue and reusable source provenance',async()=>{
  assert.equal(data.year,2025);assert.deepEqual(data.tabs.map(t=>t.id),['all','food','bakery']);
  for(const t of data.tabs){assert.equal(t.rows.length,10);assert.ok(t.scope&&t.basis);const ids=new Set();let previous=null;
- for(const r of t.rows){const amount=BigInt(r.amount);assert.ok(amount>0n);if(previous!==null)assert.ok(previous>=amount);previous=amount;assert.ok(!ids.has(r.name));ids.add(r.name);assert.ok(r.basis&&r.sourceLabel);assert.ok(['dart.fss.or.kr','egroup.go.kr','www.seoulmilk.co.kr','m.ceoscoredaily.com'].includes(new URL(r.source).hostname));if(r.id)assert.match(r.id,/^\d{13}$/)}}
+ for(const r of t.rows){const amount=BigInt(r.amount);assert.ok(amount>0n);if(previous!==null)assert.ok(previous>=amount);previous=amount;assert.ok(!ids.has(r.name));ids.add(r.name);assert.ok(r.basis&&r.sourceLabel);assert.ok(['dart.fss.or.kr'].includes(new URL(r.source).hostname));if(r.id)assert.match(r.id,/^\d{13}$/)}}
+ assert.equal(data.tabs[0].rows[0].amount,'333605938000000');assert.ok(data.tabs[0].rows.every(r=>r.basis==='연결'));assert.ok(data.tabs[1].rows.every(r=>r.basis==='별도·개별'));
  const p=await require('./lib/company').profile(data.tabs[0].rows.find(r=>r.name==='LG전자').id);assert.equal(p.stock,'066570');
  assert.match(data.tabs[2].rows.find(r=>r.name.includes('파리크라상')).note,/분할 전/);
 });

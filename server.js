@@ -13,6 +13,7 @@ const enrich=require('./lib/nutrition').createEnricher();
 const shopping=require('./lib/shopping').createShopping();
 const cachedSearch=require('./lib/search-cache')((q,field)=>search.collect(fetchAPI,q,field),
  process.env.FOOD_SEARCH_CACHE_DIR||path.join(require('node:os').tmpdir(),'food-finder-search-v1'));
+const petrochemicals=require('./lib/petrochemicals').create();
 const root=__dirname;
 const PORT=Number(process.env.PORT||3000);
 const DEMO=[
@@ -184,6 +185,7 @@ async function route(req,res){
  const u=new URL(req.url,'http://localhost');
  if(req.method!=='GET')return send(res,405,{error:'허용되지 않는 요청입니다.'});
  if(u.pathname==='/health')return send(res,200,{status:'ok',api_configured:!!key(),version:'0.6',bridge_configured:!!process.env.FOOD_FINDER_BRIDGE_URL});
+ if(u.pathname==='/api/market/materials')return send(res,200,await petrochemicals.get());
  if(u.pathname==='/api/diagnostics')return send(res,200,await diagnose());
  if(u.pathname==='/api/shopping/status')return send(res,200,shopping.status());
  if(u.pathname==='/api/shopping/candidates')return send(res,200,await shopping.search(u.searchParams.get('provider'),u.searchParams.get('q')));
